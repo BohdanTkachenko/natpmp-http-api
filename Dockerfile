@@ -29,7 +29,7 @@ RUN RUST_TARGET=$(cat /tmp/rust-target) && \
     strip natpmp-http-api && \
     chmod +x natpmp-http-api 
 
-FROM alpine:3.22
+FROM alpine:3.23
 
 WORKDIR /app
 COPY --from=builder /build/natpmp-http-api .
